@@ -1,0 +1,18 @@
+{
+  "name": "membership-portal",
+  "version": "1.0.0",
+  "description": "Membership registration backend with QR code and email notifications",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "@sendgrid/mail": "^7.7.0",
+    "qrcode": "^1.5.3"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
